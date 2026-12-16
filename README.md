@@ -8,6 +8,10 @@ et aucun nom ne s'affiche.
 Testé sur un **Xiaomi Mi 9 Lite (pyxis)** sous **EvolutionX (Android 15)**, réseau **Swisscom**,
 avec **Vector 2.2**.
 
+> 🤖 **Développé avec l'IA.** Ce projet a été réalisé par cercle10 avec l'assistance de
+> **Claude** (Anthropic) : le diagnostic du bug, le code du module, les tests et le script de
+> construction ont été écrits avec l'IA, puis validés sur un vrai téléphone.
+
 ## Cause
 
 Avec la VoLTE, la pile IMS du modem transmet l'identité de l'appelant (extra `oi` de
@@ -69,6 +73,11 @@ désinstaller.
 
 `stubs/` contient des déclarations minimales de l'API Xposed et de `android.net.Uri`, utilisées
 uniquement à la compilation (elles ne sont pas incluses dans l'APK).
+
+## Crédits
+
+- Réalisé par **cercle10**, avec l'assistance de **Claude** (Anthropic).
+- Repose sur l'API Xposed, exécutée par [Vector](https://github.com/JingMatrix/Vector) / LSPosed.
 
 ## Licence
 
